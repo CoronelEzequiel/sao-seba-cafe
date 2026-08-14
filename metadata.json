@@ -1,0 +1,6 @@
+{
+  "name": "São Seba Café - Bot WhatsApp",
+  "description": "Assistente virtual e bot de WhatsApp para o São Seba Café: recomendações por praia, harmonizações, métodos de preparo, temperatura da água e guia de barista.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
